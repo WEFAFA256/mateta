@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "houseEdge": 0.03,
+  "zones": [
+    { "key": "PURPLE",    "tier": 1, "ledges": 10, "survival": 0.78,       "color": "#a45cff" },
+    { "key": "WOODS",     "tier": 2, "ledges": 10, "survival": 0.76923077, "color": "#c98a52" },
+    { "key": "CLOUDS",    "tier": 3, "ledges": 10, "survival": 0.73333333, "color": "#7cc8ff" },
+    { "key": "SPACE",     "tier": 4, "ledges": 10, "survival": 0.72727273, "color": "#5a7bff" },
+    { "key": "WIREFRAME", "tier": 5, "ledges": 10, "survival": 0.65625,    "color": "#00e5ff" },
+    { "key": "OPERA",     "tier": 6, "ledges": 20, "survival": 0.61904762, "color": "#ff4d6d" }
+  ]
+}

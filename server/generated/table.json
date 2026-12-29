@@ -1,0 +1,87 @@
+{
+  "version": "v1",
+  "houseEdge": "0.03",
+  "scale": 1000000000,
+  "zones": [
+    {
+      "key": "PURPLE",
+      "tier": 1,
+      "ledges": 10,
+      "color": "#a45cff",
+      "hazardNano": 24540011,
+      "survival": 0.78,
+      "F": 0.78,
+      "multHundredths": 124,
+      "mult": 1.24,
+      "payoutEdge": 0.9672
+    },
+    {
+      "key": "WOODS",
+      "tier": 2,
+      "ledges": 10,
+      "color": "#c98a52",
+      "hazardNano": 25895242,
+      "survival": 0.76923077,
+      "F": 0.6000000006,
+      "multHundredths": 161,
+      "mult": 1.61,
+      "payoutEdge": 0.966000000966
+    },
+    {
+      "key": "CLOUDS",
+      "tier": 3,
+      "ledges": 10,
+      "color": "#7cc8ff",
+      "hazardNano": 30539447,
+      "survival": 0.73333333,
+      "F": 0.43999999844,
+      "multHundredths": 220,
+      "mult": 2.2,
+      "payoutEdge": 0.967999996568
+    },
+    {
+      "key": "SPACE",
+      "tier": 4,
+      "ledges": 10,
+      "color": "#5a7bff",
+      "hazardNano": 31343649,
+      "survival": 0.72727273,
+      "F": 0.32000000006545454,
+      "multHundredths": 303,
+      "mult": 3.03,
+      "payoutEdge": 0.9696000001983271
+    },
+    {
+      "key": "WIREFRAME",
+      "tier": 5,
+      "ledges": 10,
+      "color": "#00e5ff",
+      "hazardNano": 41246568,
+      "survival": 0.65625,
+      "F": 0.21000000004295455,
+      "multHundredths": 461,
+      "mult": 4.61,
+      "payoutEdge": 0.9681000001980204
+    },
+    {
+      "key": "OPERA",
+      "tier": 6,
+      "ledges": 20,
+      "color": "#ff4d6d",
+      "hazardNano": 23693450,
+      "survival": 0.61904762,
+      "F": 0.13000000022659092,
+      "multHundredths": 746,
+      "mult": 7.46,
+      "payoutEdge": 0.9698000016903683
+    }
+  ],
+  "checkpoints": [
+    { "cp": 1, "zone": "PURPLE", "atLanding": 10, "multHundredths": 124, "name": "PURPLE" },
+    { "cp": 2, "zone": "WOODS", "atLanding": 20, "multHundredths": 161, "name": "WOODS" },
+    { "cp": 3, "zone": "CLOUDS", "atLanding": 30, "multHundredths": 220, "name": "CLOUDS" },
+    { "cp": 4, "zone": "SPACE", "atLanding": 40, "multHundredths": 303, "name": "SPACE" },
+    { "cp": 5, "zone": "WIREFRAME", "atLanding": 50, "multHundredths": 461, "name": "WIREFRAME" },
+    { "cp": 6, "zone": "OPERA", "atLanding": 70, "multHundredths": 746, "name": "OPERA" }
+  ]
+}
