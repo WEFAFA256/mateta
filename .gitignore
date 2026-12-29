@@ -1,0 +1,11 @@
+node_modules/
+data/
+*.log
+.DS_Store
+
+# Engine artifacts are fetched on build (scripts/fetch-engine.mjs) from the upstream repo.
+public/game.unx
+public/runner.wasm
+public/runner.data
+public/runner.js
+public/runner.json

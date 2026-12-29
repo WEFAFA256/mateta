@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: mateta
+    runtime: node
+    plan: free
+    buildCommand: node scripts/fetch-engine.mjs
+    startCommand: node server/index.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.11.0
+      - key: MATETA_CHECKPOINT_MS
+        value: 10000
+      - key: MATETA_BANKROLL
+        value: 10000000
